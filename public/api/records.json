@@ -1,0 +1,22 @@
+[
+  {"id": "east-kazakhstan-2026", "region": "East Kazakhstan", "year": 2026, "yield": 2.26, "ndvi": 0.8, "rain": 320, "temperature": 18.6},
+  {"id": "east-kazakhstan-2025", "region": "East Kazakhstan", "year": 2025, "yield": 2.18, "ndvi": 0.78, "rain": 312, "temperature": 18.4},
+  {"id": "east-kazakhstan-2024", "region": "East Kazakhstan", "year": 2024, "yield": 2.05, "ndvi": 0.75, "rain": 295, "temperature": 18.8},
+  {"id": "east-kazakhstan-2023", "region": "East Kazakhstan", "year": 2023, "yield": 1.67, "ndvi": 0.68, "rain": 255, "temperature": 19.1},
+  {"id": "pavlodar-2026", "region": "Pavlodar", "year": 2026, "yield": 1.86, "ndvi": 0.71, "rain": 263, "temperature": 19.5},
+  {"id": "pavlodar-2025", "region": "Pavlodar", "year": 2025, "yield": 1.92, "ndvi": 0.73, "rain": 276, "temperature": 19.2},
+  {"id": "pavlodar-2024", "region": "Pavlodar", "year": 2024, "yield": 1.66, "ndvi": 0.66, "rain": 227, "temperature": 20.1},
+  {"id": "pavlodar-2023", "region": "Pavlodar", "year": 2023, "yield": 1.74, "ndvi": 0.69, "rain": 259, "temperature": 19.8},
+  {"id": "kostanay-2026", "region": "Kostanay", "year": 2026, "yield": 1.96, "ndvi": 0.74, "rain": 281, "temperature": 17.9},
+  {"id": "kostanay-2025", "region": "Kostanay", "year": 2025, "yield": 1.75, "ndvi": 0.69, "rain": 254, "temperature": 18.1},
+  {"id": "kostanay-2024", "region": "Kostanay", "year": 2024, "yield": 1.83, "ndvi": 0.71, "rain": 265, "temperature": 17.6},
+  {"id": "kostanay-2023", "region": "Kostanay", "year": 2023, "yield": 1.52, "ndvi": 0.64, "rain": 239, "temperature": 18.7},
+  {"id": "akmola-2026", "region": "Akmola", "year": 2026, "yield": 1.69, "ndvi": 0.67, "rain": 246, "temperature": 17.8},
+  {"id": "akmola-2025", "region": "Akmola", "year": 2025, "yield": 1.58, "ndvi": 0.64, "rain": 228, "temperature": 17.6},
+  {"id": "akmola-2024", "region": "Akmola", "year": 2024, "yield": 1.47, "ndvi": 0.62, "rain": 204, "temperature": 17.3},
+  {"id": "akmola-2023", "region": "Akmola", "year": 2023, "yield": 1.24, "ndvi": 0.56, "rain": 186, "temperature": 18.4},
+  {"id": "abai-2026", "region": "Abai", "year": 2026, "yield": 1.48, "ndvi": 0.63, "rain": 215, "temperature": 20.2},
+  {"id": "abai-2025", "region": "Abai", "year": 2025, "yield": 1.42, "ndvi": 0.61, "rain": 207, "temperature": 20.7},
+  {"id": "abai-2024", "region": "Abai", "year": 2024, "yield": 1.56, "ndvi": 0.65, "rain": 238, "temperature": 20.5},
+  {"id": "abai-2023", "region": "Abai", "year": 2023, "yield": 1.36, "ndvi": 0.59, "rain": 194, "temperature": 21.2}
+]

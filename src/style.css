@@ -1,0 +1,157 @@
+@font-face {
+  font-family: 'DM Sans';
+  src: url('/fonts/dm-sans-latin-wght-normal.woff2') format('woff2');
+  font-weight: 100 1000;
+  font-display: swap;
+}
+:root {
+  --pine: #193d2b;
+  --muted: #566a5e;
+  --gold: #f4c54c;
+  --line: #d9dfd0;
+  font: 16px/1.5 'DM Sans', 'Segoe UI', sans-serif;
+  color: var(--pine);
+}
+* { box-sizing: border-box }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(ellipse at 92% 18%, #f7e8b9, transparent 44%),
+              radial-gradient(ellipse at 0 45%, #dae5cf, transparent 48%), #eef0e7;
+}
+h1,h2,p,dl,dd { margin: 0 }
+a { text-decoration: none; color: inherit }
+button,select,input { font: inherit; color: inherit }
+button,select,rect[role=button] { cursor: pointer }
+:focus-visible { outline: 3px solid #b37908; outline-offset: 3px }
+header { background: var(--pine); color: #fff9e8; border-bottom: 4px solid var(--gold) }
+header :focus-visible { outline-color: var(--gold) }
+.bar,nav,.brand,.season,.between,.between a,.eyebrow,.metric,.button,.region,.search {
+  display: flex; align-items: center;
+}
+.bar,main,#root > [role] { width: min(1140px, 92%); margin: auto }
+.bar { min-height: 78px; gap: 26px }
+.brand { gap: 11px; font-size: 1.56rem; font-weight: 750; letter-spacing: -.05em }
+.brand img { width: 66px }
+nav { gap: 5px; flex: 1; margin-left: 10px }
+nav a { font-weight: 650; padding: 9px 16px; border-radius: 9px; text-transform: capitalize; font-size: .94rem }
+nav a:hover,.season:hover { background: #2c533e }
+nav [aria-current],nav [aria-current]:hover { background: var(--gold); color: var(--pine) }
+.season { position: relative; color: #fff4cc; border: 1px solid #85996f; border-radius: 9px }
+.season select { background: none; border: none; font-weight: 700; padding: 9px 34px 9px 39px; appearance: none }
+.season option { color: var(--pine); background: white }
+.season svg { position: absolute; pointer-events: none; left: 13px }
+.season svg:last-child { left: auto; right: 10px }
+main,#root > [role] {
+  margin: clamp(20px,3.5vw,47px) auto;
+  padding: clamp(20px,4vw,54px);
+  background: #fffef7e8;
+  border: 1px solid #fff;
+  border-radius: 24px;
+  box-shadow: 0 12px 48px #22381a0e, 0 0 0 1px #3145230b;
+}
+.hero { padding: 10px 0 22px; background: url('/fields.svg') no-repeat right bottom / 46% auto }
+.eyebrow { gap: 7px; font-size: .74rem; font-weight: 750; letter-spacing: .1em; text-transform: uppercase; color: #506949 }
+h1,h2 { line-height: 1.1 }
+h1 { margin: 10px 0 14px; font-size: clamp(2.3rem,5.3vw,4.2rem); font-weight: 640; letter-spacing: -.064em }
+h2 { font-size: clamp(1.4rem,2.3vw,1.8rem); font-weight: 660; letter-spacing: -.045em }
+p,dt { color: var(--muted) }
+.metrics,.columns,.pickers { display: grid; gap: 18px }
+.metrics { grid-template-columns: repeat(3,1fr); margin-top: 10px }
+.metric {
+  padding: 19px 22px; background: #f5f2da; border: 1px solid #dad7b8;
+  border-radius: 14px; gap: 16px; font-weight: 570; font-size: .93rem;
+}
+.icon { display: grid; place-items: center; min-width: 48px; height: 48px; background: #f8df8b; border-radius: 50% }
+.metric strong { display: block; margin-top: 3px; font-size: 2.16rem; line-height: 1.14; letter-spacing: -.05em }
+.metric small { font-size: 1.05rem; font-weight: 600; letter-spacing: -.02em }
+.columns,.compare { margin-top: 24px }
+.columns { grid-template-columns: 1.75fr 1fr; gap: 22px }
+.panel { padding: clamp(18px,2.4vw,30px); min-width: 0; background: #fffefa; border: 1px solid var(--line); border-radius: 16px }
+.between,.details dl div { justify-content: space-between; gap: 8px }
+.between { flex-wrap: wrap }
+.between a { color: #366748; font-weight: 700; gap: 5px; font-size: .9rem }
+.between a:hover { text-decoration: underline }
+.panel p { font-size: .92rem; margin: 10px 0 14px }
+.recharts-wrapper text { font: 550 13px 'DM Sans',sans-serif; fill: #42584a }
+.recharts-label-list text { font-weight: 700; fill: var(--pine) }
+rect[role=button]:hover { filter: brightness(.9) }
+.details { display: flex; flex-direction: column }
+.details h2 { margin-top: 11px }
+.details dl { margin: 12px 0 22px; flex: 1 }
+.details dl div { display: flex; padding: 9px 0; font-size: .97rem }
+.details dl div + div { border-top: 1px solid #e7eade }
+dd { font-weight: 700 }
+.button,#root > [role] button {
+  justify-content: center; gap: 10px; border: none; background: var(--pine);
+  color: #fffdf3; padding: 12px 17px; font-weight: 650; border-radius: 9px;
+}
+.button:hover,#root > [role] button:hover { background: #325f42 }
+#root > [role] button { margin-top: 20px }
+.search { position: relative; margin-bottom: 14px }
+.search svg { position: absolute; left: 14px }
+.search input,.pickers select { background: white; border: 1px solid #b4bda9; border-radius: 9px; padding: 11px; width: 100% }
+.search input { padding-left: 42px }
+.region { background: transparent; width: 100%; border: none; border-radius: 9px; padding: 15px 12px; font-weight: 650; gap: 12px; text-align: left }
+.region:hover { background: #edf2e7 }
+.region[aria-pressed=true] { background: #f9e7a5 }
+.region span { margin-left: auto; white-space: nowrap; font-weight: 500; font-size: .93rem }
+.pickers { grid-template-columns: 1fr 1fr; background: #f5f2da; border-radius: 10px; padding: 18px }
+.pickers label { font-size: .9rem; font-weight: 650; min-width: 0 }
+.pickers select { display: block; margin-top: 6px; font-size: 1rem }
+table { width: 100%; border-collapse: collapse; margin: 14px 0 20px; font-variant-numeric: tabular-nums }
+td,th { padding: 15px 8px; border-bottom: 1px solid var(--line); text-align: right }
+th:first-child { text-align: left }
+td:last-child { background: #f1f5eb; font-weight: 700 }
+@media (max-width: 960px) {
+  .bar { gap: 12px }
+  nav a { padding: 9px 10px }
+  .brand img { width: 48px }
+  .metric { padding: 15px; gap: 10px; font-size: .82rem }
+  .icon { min-width: 34px; height: 34px }
+  .icon svg { width: 20px }
+  .columns { grid-template-columns: 1.5fr 1fr; gap: 12px }
+  .hero p { max-width: 53% }
+}
+@media (max-width: 820px) {
+  .bar { flex-wrap: wrap; padding: 12px 0 }
+  nav { order: 1; flex-basis: 100%; margin: 0 }
+  nav a { flex: 1; text-align: center }
+  .season { margin-left: auto }
+  .columns { grid-template-columns: 1fr }
+  .metric { align-items: start; flex-direction: column }
+}
+@media (max-width: 600px) {
+  .brand { font-size: 1.23rem; gap: 6px }
+  .brand img { width: 38px }
+  .season select { font-size: .86rem; padding: 7px 25px 7px 10px }
+  .season svg:first-child { display: none }
+  .season svg:last-child { right: 5px }
+  nav a { font-size: .86rem; padding: 8px 4px }
+  main { padding: 18px 14px; border-radius: 17px }
+  .hero { background-size: 58% auto; padding-bottom: 15px }
+  .hero p { max-width: 52%; font-size: .85rem }
+  h1 { font-size: 2.15rem }
+  .metrics { gap: 6px }
+  .metric { padding: 10px 6px; line-height: 1.25; font-size: .74rem; border-radius: 10px; text-align: center; align-items: center }
+  .metric span:not(.icon) { display: block; max-width: 78px; margin: auto; min-height: 2.5em }
+  .metric strong { font-size: 1.35rem; margin-top: 6px }
+  .metric small { display: block; font-size: .78rem }
+  .panel { padding: 16px 12px }
+  .between a { font-size: .79rem }
+  .panel p { font-size: .8rem }
+  .recharts-wrapper text { font-size: 11px }
+  .columns,.compare { margin-top: 14px }
+  .pickers { padding: 10px; grid-template-columns: 1fr; gap: 10px }
+  table { font-size: .75rem; table-layout: fixed; overflow-wrap: anywhere }
+  th:first-child { width: 28% }
+  td,th { padding: 12px 2px }
+}
+@media (max-width: 370px) {
+  table { font-size: .65rem }
+  .compare { padding: 12px 7px }
+  .brand img,.icon { display: none }
+  .bar { gap: 6px }
+  .metric { font-size: .67rem; padding: 9px 2px }
+  .hero { background-size: 48% auto }
+}

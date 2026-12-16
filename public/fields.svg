@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 180">
+<defs>
+ <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".35" stop-color="white"/></linearGradient>
+ <mask id="mist"><rect width="500" height="180" fill="url(#fade)"/></mask>
+ <linearGradient id="petal" x2="0" y2="1"><stop stop-color="#ffc932"/><stop offset="1" stop-color="#d78716"/></linearGradient>
+ <path id="ray" d="M0 2Q-15-22 0-48Q12-31 0 2" fill="url(#petal)"/>
+ <g id="ring"><use href="#ray" transform="rotate(0.0)"/><use href="#ray" transform="rotate(25.7)"/><use href="#ray" transform="rotate(51.4)"/><use href="#ray" transform="rotate(77.1)"/><use href="#ray" transform="rotate(102.9)"/><use href="#ray" transform="rotate(128.6)"/><use href="#ray" transform="rotate(154.3)"/><use href="#ray" transform="rotate(180.0)"/><use href="#ray" transform="rotate(205.7)"/><use href="#ray" transform="rotate(231.4)"/><use href="#ray" transform="rotate(257.1)"/><use href="#ray" transform="rotate(282.9)"/><use href="#ray" transform="rotate(308.6)"/><use href="#ray" transform="rotate(334.3)"/></g>
+ <g id="bloom">
+ <use href="#ring" transform="rotate(13) scale(.88)"/>
+ <use href="#ring"/>
+ <circle r="21" fill="#a4621c"/><circle r="18" fill="#5d401c"/>
+ <circle cx="0.0" cy="0.0" r="1.1" fill="#b87a2b"/><circle cx="-1.4" cy="1.3" r="1.1" fill="#b87a2b"/><circle cx="0.2" cy="-2.7" r="1.1" fill="#b87a2b"/><circle cx="2.0" cy="2.6" r="1.1" fill="#b87a2b"/><circle cx="-3.8" cy="-0.7" r="1.1" fill="#b87a2b"/><circle cx="3.6" cy="-2.3" r="1.1" fill="#b87a2b"/><circle cx="-1.2" cy="4.5" r="1.1" fill="#b87a2b"/><circle cx="-2.3" cy="-4.5" r="1.1" fill="#b87a2b"/><circle cx="5.1" cy="1.9" r="1.1" fill="#b87a2b"/><circle cx="-5.3" cy="2.2" r="1.1" fill="#b87a2b"/><circle cx="2.6" cy="-5.5" r="1.1" fill="#b87a2b"/><circle cx="1.9" cy="6.1" r="1.1" fill="#b87a2b"/><circle cx="-5.8" cy="-3.3" r="1.1" fill="#b87a2b"/><circle cx="6.8" cy="-1.5" r="1.1" fill="#b87a2b"/><circle cx="-4.1" cy="5.9" r="1.1" fill="#b87a2b"/><circle cx="-1.0" cy="-7.4" r="1.1" fill="#b87a2b"/><circle cx="5.9" cy="5.0" r="1.1" fill="#b87a2b"/><circle cx="-7.9" cy="0.3" r="1.1" fill="#b87a2b"/><circle cx="5.8" cy="-5.7" r="1.1" fill="#b87a2b"/><circle cx="-0.4" cy="8.4" r="1.1" fill="#b87a2b"/><circle cx="-5.5" cy="-6.6" r="1.1" fill="#b87a2b"/><circle cx="8.7" cy="1.2" r="1.1" fill="#b87a2b"/><circle cx="-7.4" cy="5.1" r="1.1" fill="#b87a2b"/><circle cx="2.0" cy="-9.0" r="1.1" fill="#b87a2b"/><circle cx="4.7" cy="8.2" r="1.1" fill="#b87a2b"/><circle cx="-9.1" cy="-2.9" r="1.1" fill="#b87a2b"/><circle cx="8.9" cy="-4.1" r="1.1" fill="#b87a2b"/><circle cx="-3.9" cy="9.2" r="1.1" fill="#b87a2b"/><circle cx="-3.4" cy="-9.6" r="1.1" fill="#b87a2b"/><circle cx="9.1" cy="4.8" r="1.1" fill="#b87a2b"/><circle cx="-10.2" cy="2.7" r="1.1" fill="#b87a2b"/><circle cx="5.8" cy="-9.0" r="1.1" fill="#b87a2b"/><circle cx="1.8" cy="10.7" r="1.1" fill="#b87a2b"/><circle cx="-8.7" cy="-6.8" r="1.1" fill="#b87a2b"/><circle cx="11.2" cy="-0.9" r="1.1" fill="#b87a2b"/><circle cx="-7.7" cy="8.3" r="1.1" fill="#b87a2b"/><circle cx="0.1" cy="-11.5" r="1.1" fill="#b87a2b"/><circle cx="7.8" cy="8.7" r="1.1" fill="#b87a2b"/><circle cx="-11.8" cy="-1.1" r="1.1" fill="#b87a2b"/><circle cx="9.6" cy="-7.2" r="1.1" fill="#b87a2b"/><circle cx="-2.2" cy="11.9" r="1.1" fill="#b87a2b"/><circle cx="-6.5" cy="-10.4" r="1.1" fill="#b87a2b"/><circle cx="12.0" cy="3.3" r="1.1" fill="#b87a2b"/><circle cx="-11.2" cy="5.7" r="1.1" fill="#b87a2b"/><circle cx="4.4" cy="-11.9" r="1.1" fill="#b87a2b"/><circle cx="4.8" cy="11.9" r="1.1" fill="#b87a2b"/><circle cx="-11.8" cy="-5.6" r="1.1" fill="#b87a2b"/><circle cx="12.6" cy="-3.9" r="1.1" fill="#b87a2b"/><circle cx="-6.7" cy="11.5" r="1.1" fill="#b87a2b"/><circle cx="-2.8" cy="-13.1" r="1.1" fill="#b87a2b"/><circle cx="11.1" cy="7.9" r="1.1" fill="#b87a2b"/><circle cx="-13.6" cy="1.7" r="1.1" fill="#b87a2b"/><circle cx="9.0" cy="-10.5" r="1.1" fill="#b87a2b"/><circle cx="0.5" cy="14.0" r="1.1" fill="#b87a2b"/><circle cx="-9.9" cy="-10.1" r="1.1" fill="#b87a2b"/><circle cx="14.2" cy="0.8" r="1.1" fill="#b87a2b"/><circle cx="-11.1" cy="9.1" r="1.1" fill="#b87a2b"/><circle cx="2.0" cy="-14.4" r="1.1" fill="#b87a2b"/><circle cx="8.3" cy="12.1" r="1.1" fill="#b87a2b"/><circle cx="-14.4" cy="-3.3" r="1.1" fill="#b87a2b"/><circle cx="13.0" cy="-7.3" r="1.1" fill="#b87a2b"/><circle cx="-4.7" cy="14.3" r="1.1" fill="#b87a2b"/><circle cx="-6.2" cy="-13.8" r="1.1" fill="#b87a2b"/><circle cx="14.0" cy="6.0" r="1.1" fill="#b87a2b"/><circle cx="-14.5" cy="5.1" r="1.1" fill="#b87a2b"/><circle cx="7.3" cy="-13.6" r="1.1" fill="#b87a2b"/><circle cx="3.9" cy="15.1" r="1.1" fill="#b87a2b"/><circle cx="-13.2" cy="-8.6" r="1.1" fill="#b87a2b"/><circle cx="15.6" cy="-2.6" r="1.1" fill="#b87a2b"/><circle cx="-9.9" cy="12.5" r="1.1" fill="#b87a2b"/><circle cx="-1.2" cy="-16.0" r="1.1" fill="#b87a2b"/><circle cx="11.8" cy="11.1" r="1.1" fill="#b87a2b"/><circle cx="-16.3" cy="-0.2" r="1.1" fill="#b87a2b"/><circle cx="12.2" cy="-10.9" r="1.1" fill="#b87a2b"/><circle cx="-1.6" cy="16.4" r="1.1" fill="#b87a2b"/><circle cx="-10.0" cy="-13.3" r="1.1" fill="#b87a2b"/><circle cx="16.4" cy="3.1" r="1.1" fill="#b87a2b"/><circle cx="-14.3" cy="8.9" r="1.1" fill="#b87a2b"/><circle cx="4.6" cy="-16.3" r="1.1" fill="#b87a2b"/><circle cx="7.7" cy="15.2" r="1.1" fill="#b87a2b"/><circle cx="-16.1" cy="-6.1" r="1.1" fill="#b87a2b"/><circle cx="16.1" cy="-6.4" r="1.1" fill="#b87a2b"/><circle cx="-7.6" cy="15.7" r="1.1" fill="#b87a2b"/><circle cx="-5.0" cy="-16.8" r="1.1" fill="#b87a2b"/><circle cx="15.1" cy="9.0" r="1.1" fill="#b87a2b"/><circle cx="-17.3" cy="3.6" r="1.1" fill="#b87a2b"/><circle cx="10.4" cy="-14.4" r="1.1" fill="#b87a2b"/><circle cx="2.1" cy="17.8" r="1.1" fill="#b87a2b"/><circle cx="-13.6" cy="-11.8" r="1.1" fill="#b87a2b"/><circle cx="18.1" cy="-0.5" r="1.1" fill="#b87a2b"/><circle cx="-13.1" cy="12.7" r="1.1" fill="#b87a2b"/>
+ </g>
+ <g id="leaf"><path fill="currentColor" d="M0 0Q-6-33 53-29C46-22 38 14 0 0"/><path d="M-6 6Q8-10 39-23" fill="none" stroke="#b4bc60" stroke-width="1.4"/></g>
+ <g id="flower">
+ <path d="M0 0Q-4 55 10 134" stroke="#3c5f35" stroke-width="5" fill="none"/>
+ <use href="#leaf" transform="translate(-3 69) scale(-1 1) rotate(-8)" color="#416738"/>
+ <use href="#leaf" transform="translate(6 87) rotate(6)" color="#66833c"/>
+ <use href="#leaf" transform="translate(11 112) scale(-1.4 1.2) rotate(25)" color="#274f30"/>
+ <use href="#bloom" transform="rotate(-15) scale(.96 1)"/>
+ </g>
+</defs>
+<g mask="url(#mist)">
+ <circle cx="238" cy="107" r="64" fill="#ffe5a0"/>
+ <path d="M0 130Q140 73 221 103T500 75V180H0" fill="#d7dbac"/>
+ <path d="M0 158Q185 126 300 95T500 86V180H0" fill="#95ad72"/>
+ <path d="M0 147Q220 78 500 161V180H0" fill="#f5ce64"/>
+ <path d="M0 161Q162 92 335 151Q126 114 60 180H0" fill="#ddb049"/>
+ <path d="M0 145Q115 139 246 179H0" fill="#779350"/>
+ <path d="M70 180Q275 95 500 101V180" fill="#648843"/>
+ <path d="M90 180Q293 111 500 111M182 180Q312 116 500 118M246 180Q347 126 500 126" fill="none" stroke="#9dae53" stroke-width="5"/>
+ <path d="M207 180Q370 126 500 141V180" fill="#365f39"/>
+ <path d="M123 59q9-2 14 5q3-9 12-10M157 43q8-3 12 4q3-7 10-9M104 81q5-2 10 2q1-6 7-6" stroke="#657852" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+ <use href="#flower" transform="translate(267 125) scale(.52) rotate(-8)"/>
+ <use href="#flower" transform="translate(322 96) scale(.85) rotate(-13)"/>
+ <use href="#flower" transform="translate(461 89) scale(.9) rotate(12)"/>
+ <use href="#flower" transform="translate(390 62) scale(1.22) rotate(8)"/>
+ <use href="#flower" transform="translate(434 142) scale(.68)"/>
+ <use href="#leaf" transform="translate(465 180) rotate(-10)" color="#4f743c"/>
+</g></svg>
